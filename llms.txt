@@ -1,0 +1,21 @@
+# DOTS Calculator
+
+> Free powerlifting calculators and open-source scoring libraries for DOTS (2020), One Rep Max (1RM), Strength Standards, Wilks/Wilks2, and IPF GL Points.
+
+Website: https://dotscalculator.com/
+
+## Calculators & Reference Pages
+- [DOTS Calculator](https://dotscalculator.com/): Official 2020 DOTS score calculator for men and women in kg or lb.
+- [1RM Calculator](https://dotscalculator.com/1rm-calculator): 6-formula One Rep Max estimator (Epley, Brzycki, Lombardi, Mayhew, O'Conner, Wathan) with training percentage table.
+- [Strength Standards](https://dotscalculator.com/strength-standards): Squat, Bench Press, and Deadlift strength standards by bodyweight and sex.
+- [Wilks Calculator](https://dotscalculator.com/wilks-calculator): Classic Wilks and Wilks2 powerlifting score calculator.
+- [IPF GL Points Calculator](https://dotscalculator.com/ipf-gl-points-calculator): Official IPF Goodlift Points calculator for Raw and Equipped divisions.
+
+## Open-Source Libraries
+- **JavaScript / npm:** `dots-score-calculator` — Official 2020 DOTS polynomial calculator library and CLI.
+- **Python / PyPI:** `dots-score-calculator` — Python package and CLI for DOTS scores and coefficient tables.
+- **Rust / crates.io:** `onerm-calc` — 6-formula 1RM estimation crate.
+- **Dart / pub.dev:** `onerm_calculator` — Flutter/Dart 1RM library.
+- **Ruby / RubyGems:** `strength_standards` — Powerlifting strength standard tier classifier.
+- **PHP / Packagist:** `dotscalculator/strength-standards` — PHP strength standards library.
+- **Go / pkg.go.dev:** `github.com/nbkdevs/wilks-ipf-calculator` — Wilks, Wilks2, and IPF GL Points Go module and CLI.
