@@ -1,0 +1,35 @@
+{
+  "name": "dots-score-calculator",
+  "version": "1.0.0",
+  "description": "Offline powerlifting DOTS score calculator library and CLI using official 2020 DOTS coefficients.",
+  "main": "index.js",
+  "bin": {
+    "dots-calc": "cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "dots",
+    "powerlifting",
+    "dots-calculator",
+    "dots-score",
+    "strength",
+    "squat",
+    "bench",
+    "deadlift"
+  ],
+  "author": "DOTS Calculator",
+  "license": "MIT",
+  "homepage": "https://dotscalculator.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/dots-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nbkdevs/dots-calculator/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
